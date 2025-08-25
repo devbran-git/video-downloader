@@ -1,0 +1,12 @@
+# Baixar vídeos do YouTube
+yt-dlp>=2025.1.12
+
+# Whisper da OpenAI (não confundir com 'whisper' errado)
+openai-whisper>=20231117
+
+# PyTorch (CPU por padrão; para GPU instale conforme https://pytorch.org/get-started/locally/)
+torch>=2.2.0
+
+
+# To run
+# pip install -r requirements.txt
